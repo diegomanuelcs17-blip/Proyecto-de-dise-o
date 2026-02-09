@@ -1,0 +1,61 @@
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #5a0c0cef, #0a2250);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+
+.login-card {
+  background: rgba(3, 5, 81, 0.85);
+  backdrop-filter: blur(10px);
+  border-radius: 18px;
+  padding: 30px;
+  width: 100%;
+  max-width: 420px;
+  color: lch(47% 62.14 132.01);
+  box-shadow: 0 15px 40px rgba(10, 6, 90, 0.3);
+}
+
+
+.form-control {
+  background: rgba(45, 35, 35, 0.25);
+  border: none;
+  color: rgb(166, 32, 32);
+}
+
+.form-control::placeholder {
+  color: #491515;
+}
+
+.form-control:focus {
+  background: rgba(59, 20, 20, 0.3);
+  color: rgb(194, 50, 50);
+  box-shadow: none;
+}
+
+
+.btn-gradient {
+  background: linear-gradient(90deg, #ffb85c, #5dd6b0);
+  border: none;
+  color: rgb(74, 13, 13);
+  font-weight: bold;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.btn-gradient:hover {
+  opacity: 0.9;
+}
+
+
+a {
+  color: #671212;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
